@@ -1,5 +1,10 @@
 # Changelog
 
+## bevy_mod_rounded_box 0.13.0 (2026-12-26)
+
+### Changed
+- Updated Bevy dependency to 0.19.
+
 ## bevy_mod_rounded_box 0.12.0 (2026-02-18)
 
 ### Changed
